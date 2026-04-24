@@ -76,6 +76,42 @@
                 }
 
                 Console.WriteLine($"A jeladások száma: {db} ");
+
+                //5.feladat)
+
+              
+                int maxSebesseg = 0;
+                for (int i = 0; i < jeladasok.Count; i++)
+                {
+                    string[] aktadatok = jeladasok[i].Split('\t');
+                    int aktualisSeb = int.Parse(aktadatok[3]); 
+
+                    if (aktualisSeb > maxSebesseg)
+                    {
+                        maxSebesseg = aktualisSeb;
+                    }
+                }
+
+                Console.WriteLine("5. feladat");
+                Console.WriteLine($"A legnagyobb sebesség km/h: {maxSebesseg}");
+
+               
+                Console.Write("A járművek: ");
+                for (int i = 0; i < jeladasok.Count; i++)
+                {
+                    string[] aktadatok = jeladasok[i].Split('\t');
+                    int aktualisSeb = int.Parse(aktadatok[3]);
+
+                    if (aktualisSeb == maxSebesseg)
+                    {
+                        Console.Write($"{aktadatok[0]} ");
+                       
+                    }
+                    
+                }
+                
+
+                //6.feladat)
             }
         }
     }
